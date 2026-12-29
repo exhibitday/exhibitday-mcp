@@ -1,0 +1,32 @@
+{
+  "name": "exhibitday",
+  "version": "1.0.0",
+  "description": "Plan trade shows with your AI assistant: events, tasks, assets, travel, budgets and ROI, with your own ExhibitDay permissions.",
+  "author": {
+    "name": "ExhibitDay, Inc.",
+    "email": "support@exhibitday.com",
+    "url": "https://www.exhibitday.com/"
+  },
+  "homepage": "https://mcp.exhibitday.com/",
+  "keywords": [
+    "trade shows",
+    "trade show planning",
+    "exhibitors",
+    "event planning",
+    "conferences",
+    "event tasks",
+    "booth",
+    "assets",
+    "event budget",
+    "ROI",
+    "ExhibitDay"
+  ],
+  "license": "MIT",
+  "mcpServers": {
+    "exhibitday": {
+      "type": "http",
+      "url": "https://mcp.exhibitday.com/mcp"
+    }
+  },
+  "privacyPolicyUrl": "https://www.exhibitday.com/PrivacyPolicy"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "exhibitday",
+  "description": "ExhibitDay plugin for Claude Code",
+  "owner": {
+    "name": "ExhibitDay, Inc.",
+    "email": "support@exhibitday.com"
+  },
+  "plugins": [
+    {
+      "name": "exhibitday",
+      "source": "./",
+      "description": "Plan trade shows with your AI assistant: events, tasks, assets, travel, budgets and ROI, with your own ExhibitDay permissions."
+    }
+  ]
+}
