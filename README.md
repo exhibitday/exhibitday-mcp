@@ -1,5 +1,7 @@
 # ExhibitDay MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-exhibitday-exhibitday-mcp-90e649e9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-exhibitday-exhibitday-mcp-90e649e9)
+
 <img src="assets/icon.png" alt="ExhibitDay logo" width="96">
 
 [ExhibitDay](https://www.exhibitday.com/) is trade show planning, project management, and event team collaboration software for exhibitors.
