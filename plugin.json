@@ -10,17 +10,16 @@
   },
   "homepage": "https://mcp.exhibitday.com/",
   "keywords": [
-    "trade shows",
-    "trade show planning",
+    "trade-shows",
+    "event-planning",
     "exhibitors",
-    "event planning",
     "conferences",
-    "event tasks",
+    "project-management",
     "booth",
-    "assets",
-    "event budget",
-    "ROI",
-    "ExhibitDay"
+    "event-budget",
+    "travel",
+    "shipments",
+    "assets"
   ],
   "license": "MIT"
 }
