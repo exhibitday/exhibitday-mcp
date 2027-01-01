@@ -45,7 +45,7 @@ You need an ExhibitDay account. You can [create one for free](https://www.exhibi
 | Claude | [Connect Claude](https://mcp.exhibitday.com/#claude) |
 | ChatGPT | [Connect ChatGPT](https://mcp.exhibitday.com/#chatgpt) |
 | Gemini | [Connect Gemini](https://mcp.exhibitday.com/#gemini) |
-| Microsoft Copilot | [Connect a Copilot Studio agent](https://mcp.exhibitday.com/#copilot) |
+| Microsoft Copilot | [Add ExhibitDay from Microsoft 365 Copilot](https://mcp.exhibitday.com/#copilot) or get it in the [Microsoft Marketplace](https://marketplace.microsoft.com/en-us/product/WA200014423) |
 | Grok | [Connect Grok](https://mcp.exhibitday.com/#grok) |
 | Mistral | [Connect Mistral](https://mcp.exhibitday.com/#mistral) |
 | Other AI apps | [Connect another app](https://mcp.exhibitday.com/#other) |
